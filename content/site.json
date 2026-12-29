@@ -1,0 +1,320 @@
+{
+  "url": "https://shayon001.github.io",
+  "name": "Shayondip Mitra",
+  "title": "Shayondip Mitra, AI/ML developer in medical image processing",
+  "description": "Shayondip Mitra is an AI/ML developer working on medical image segmentation and classification. Research presented at IEEE INDICON 2026 and accepted at AIHC 2027.",
+  "email": "shayondip28@gmail.com",
+  "cv": "/assets/Shayondip-Mitra-CV.pdf",
+  "links": [
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Shayon001",
+      "handle": "Shayon001"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/shayondip98/",
+      "handle": "shayondip98"
+    }
+  ],
+  "hero": {
+    "role": "AI/ML developer working on",
+    "typed": [
+      "medical image segmentation",
+      "medical image classification",
+      "deep learning and computer vision",
+      "reliable AI for healthcare"
+    ],
+    "intro": "I build deep learning models for medical images and check whether they still work on images from a different source. I'm a final-year B.Tech student at KIIT, with research presented at IEEE INDICON 2026 and accepted at AIHC 2027.",
+    "caption": "Segmentation means finding this edge. The outline is a mask made from my own photo; our papers do the same for burns, foot ulcers and skin lesions."
+  },
+  "about": {
+    "text": [
+      "I'm Shayon, a final-year student of Electronics and Computer Science Engineering at KIIT in Bhubaneswar, India. I work on deep learning for medical images: ovarian ultrasound, foot ulcers, burns, skin lesions, retinal scans and dental X-rays.",
+      "Our projects start with the dataset, before any training. In one public foot ulcer dataset, seven photos were in both the training set and the validation set. A model tested that way looks better than it is, so we take the copies out first.",
+      "On our papers I have worked on the framework, the data audit, model training, contribution analysis and the writing in LaTeX."
+    ],
+    "facts": [
+      [
+        "Studying",
+        "B.Tech, Electronics and Computer Science Engineering, KIIT, 2023 to 2027"
+      ],
+      [
+        "Open to",
+        "AI/ML internships, software engineering roles and research collaboration"
+      ],
+      [
+        "Next",
+        "Applying for a Master's degree"
+      ]
+    ]
+  },
+  "researchNote": "Also a co-author of a review paper on generative AI models at ICICIS 2026.",
+  "interests": [
+    [
+      "Medical image segmentation",
+      "Outlining a wound, a lesion or an organ, pixel by pixel."
+    ],
+    [
+      "Medical image classification",
+      "Telling conditions apart from a single scan."
+    ],
+    [
+      "Cross-dataset generalization",
+      "Does the model still work when the images come from somewhere else?"
+    ],
+    [
+      "Few-shot and label-efficient learning",
+      "Adapting to new images from one or five labelled examples."
+    ],
+    [
+      "Uncertainty-aware medical AI",
+      "Models that show how sure they are, and are right about it."
+    ],
+    [
+      "Reliable AI for healthcare",
+      "Clean data, fair tests and limits stated in plain words."
+    ]
+  ],
+  "skills": [
+    [
+      "Programming languages",
+      [
+        "Python",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS"
+      ]
+    ],
+    [
+      "Machine learning",
+      [
+        "Image classification",
+        "Model evaluation",
+        "Ablation studies",
+        "Calibration"
+      ]
+    ],
+    [
+      "Deep learning",
+      [
+        "CNNs",
+        "Transformers",
+        "U-Net",
+        "DeepLabV3+",
+        "SegFormer",
+        "EfficientNet",
+        "Few-shot learning"
+      ]
+    ],
+    [
+      "Computer vision",
+      [
+        "Image segmentation",
+        "Object detection",
+        "YOLOv8",
+        "Faster R-CNN",
+        "Grad-CAM"
+      ]
+    ],
+    [
+      "Medical image processing",
+      [
+        "Dataset auditing",
+        "Data leakage checks",
+        "Segmentation masks",
+        "Ultrasound",
+        "Retinal fundus and OCT",
+        "Dermoscopy",
+        "Dental X-ray"
+      ]
+    ],
+    [
+      "Frameworks and libraries",
+      [
+        "PyTorch",
+        "Hugging Face Transformers",
+        "OpenCV",
+        "React",
+        "Three.js"
+      ]
+    ],
+    [
+      "Development tools",
+      [
+        "Git and GitHub",
+        "Kaggle Notebooks",
+        "VS Code",
+        "LaTeX",
+        "Figma"
+      ]
+    ],
+    [
+      "Other",
+      [
+        "Excel",
+        "Word",
+        "PCB design basics",
+        "Graphic design"
+      ]
+    ]
+  ],
+  "projects": {
+    "feature": {
+      "paper": "fsr-net",
+      "title": "FSR-Net: checking ultrasound scans for PCOS",
+      "tag": "B.Tech major project",
+      "problem": "Reading an ovarian ultrasound takes time and depends on who reads it. Networks that help are usually large.",
+      "built": "A four-part network with 1.88 million parameters. It looks at follicle texture, repeating patterns and how the follicles sit together.",
+      "part": "Framework, data audit, model training, contribution analysis and writing.",
+      "tools": [
+        "Python",
+        "CNN and transformer layers",
+        "Grad-CAM",
+        "LayerCAM",
+        "LIME"
+      ],
+      "result": "98.17% accuracy on 600 held-out images and 94.09% on 897 images from a separate collection."
+    },
+    "cards": [
+      {
+        "plate": "tooth",
+        "title": "Dental X-ray detection",
+        "text": "Compares two object detectors, YOLOv8 and Faster R-CNN, on dental X-rays from three datasets.",
+        "tools": [
+          "Python",
+          "YOLOv8",
+          "Faster R-CNN"
+        ],
+        "repo": "",
+        "demo": ""
+      },
+      {
+        "plate": "classes",
+        "title": "Skin lesion classification",
+        "text": "Sorts skin images from the HAM10000 dataset into lesion types with EfficientNet-B0. Built in a team of five students.",
+        "tools": [
+          "Python",
+          "EfficientNet-B0",
+          "HAM10000"
+        ],
+        "repo": "",
+        "demo": ""
+      },
+      {
+        "plate": "pens",
+        "title": "Pen Fight Arena",
+        "text": "A 3D browser game. Two players flick pens across a school desk and try to knock the other pen off, online or against the computer.",
+        "tools": [
+          "React",
+          "TypeScript",
+          "Three.js",
+          "Rapier physics",
+          "Socket.IO"
+        ],
+        "repo": "",
+        "demo": ""
+      }
+    ]
+  },
+  "experience": [
+    {
+      "when": "January 2027",
+      "what": "Paper accepted at AIHC 2027",
+      "where": "Hyderabad, India",
+      "note": "Few-shot segmentation of diabetic foot ulcers. Second author.",
+      "link": "/research/foot-ulcer-few-shot/"
+    },
+    {
+      "when": "18 to 20 December 2026",
+      "what": "Paper presented at IEEE INDICON 2026",
+      "where": "Chennai, India",
+      "note": "FSR-Net, a small network for PCOS ultrasound images.",
+      "link": "/research/fsr-net/"
+    },
+    {
+      "when": "October to November 2026",
+      "what": "Data Analysis Intern",
+      "where": "VELOOP Rewards, remote",
+      "note": "One-month internship from 25 October."
+    },
+    {
+      "when": "October to November 2026",
+      "what": "Frontend Development Intern",
+      "where": "CodeAlpha, online",
+      "note": "One-month internship, 20 October to 20 November."
+    },
+    {
+      "when": "October 2026",
+      "what": "Python Development Intern",
+      "where": "Pinnacle Labs",
+      "note": "One-month internship from 1 October."
+    }
+  ],
+  "education": [
+    {
+      "when": "2023 to 2027",
+      "what": "B.Tech, Electronics and Computer Science Engineering",
+      "where": "Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar, India",
+      "note": "Final year. Major project: FSR-Net."
+    },
+    {
+      "when": "HSC",
+      "what": "Cantonment Public School & College",
+      "where": "Chittagong, Bangladesh",
+      "note": "Higher Secondary Certificate, GPA 5.00 out of 5.00"
+    },
+    {
+      "when": "SSC",
+      "what": "Chittagong Collegiate School",
+      "where": "Chittagong, Bangladesh",
+      "note": "Secondary School Certificate, GPA 5.00 out of 5.00"
+    }
+  ],
+  "certificates": [
+    {
+      "img": "cert-indicon",
+      "w": 2424,
+      "h": 1718,
+      "title": "Paper presentation, IEEE INDICON 2026",
+      "issuer": "IEEE India Council and Sri Sairam Engineering College",
+      "date": "18 to 20 December 2026",
+      "group": "Conference",
+      "note": "Awarded to all authors of FSR-Net. Signatures are hidden.",
+      "verify": ""
+    },
+    {
+      "img": "cert-altium",
+      "w": 2408,
+      "h": 1730,
+      "title": "PCB Basic Design Course",
+      "issuer": "Altium Education",
+      "date": "26 September 2026",
+      "group": "Online course",
+      "note": "The certificate ID is hidden.",
+      "verify": ""
+    },
+    {
+      "img": "cert-kaggle",
+      "w": 2432,
+      "h": 1472,
+      "title": "Python Coder badge",
+      "issuer": "Kaggle",
+      "date": "20 July 2026",
+      "group": "Technical",
+      "note": "",
+      "verify": ""
+    }
+  ],
+  "contact": "I'm open to AI/ML internships, software engineering roles and research work. Email is the quickest way to reach me.",
+  "github": {
+    "user": "Shayon001",
+    "hide": [
+      "Shayon001",
+      "Shayon001.github.io"
+    ],
+    "featured": [],
+    "minActiveDays": 10
+  }
+}

@@ -1,0 +1,505 @@
+[
+  {
+    "slug": "fsr-net",
+    "plate": "ultrasound",
+    "plateLabel": "Line drawing of an ultrasound sector with an ovary and its follicles",
+    "published": true,
+    "status": "Presented at IEEE INDICON 2026",
+    "venue": "23rd IEEE India Council International Conference (IEEE INDICON 2026), Chennai, India, 18 to 20 December 2026",
+    "title": "FSR-Net: A Lightweight Multi-Branch Architecture for PCOS Ultrasound Classification",
+    "short": "FSR-Net",
+    "authors": [
+      "Shayondip Mitra",
+      "Aninda Nath",
+      "Antima Pathick Prachy",
+      "Pramity Majumder",
+      "Debajit Paul",
+      "Shruti"
+    ],
+    "domain": "Medical image classification, ovarian ultrasound",
+    "summary": "Sorts ovarian ultrasound images into normal and polycystic ovary syndrome (PCOS). At 1.88 million parameters it is far smaller than the standard networks it was compared with.",
+    "lead": "Polycystic ovary syndrome (PCOS) is often checked with ultrasound, but reading the scans takes time and depends on who reads them. FSR-Net is a small network that sorts ovarian ultrasound images into PCOS and normal.",
+    "problem": "Earlier studies report high accuracy, but almost all of them test on one image source and do not remove repeated images first. If the same scan is in both the training and the test data, the score looks better than it should. We wanted a small model, tested on cleaned data and again on images from a separate collection.",
+    "approach": {
+      "intro": "The network has four parts:",
+      "items": [
+        [
+          "Local morphology branch",
+          "looks at the fine texture of each follicle."
+        ],
+        [
+          "Spectral constellation branch",
+          "picks up repeating patterns across the ovary with a learnable frequency filter."
+        ],
+        [
+          "Relational follicle-context transformer",
+          "looks at where follicles sit relative to each other."
+        ],
+        [
+          "Cross-branch gated fusion",
+          "decides how much each branch counts for the image in front of it."
+        ]
+      ]
+    },
+    "contributions": [
+      "A four-part network with 1,876,368 parameters.",
+      "A cleaned set of 4,893 images, taken from about 20,300 raw ones, with exact and near copies removed.",
+      "Six published PCOS methods and three standard networks, all tested on the same split.",
+      "An ablation study, and Grad-CAM, LayerCAM and LIME maps that show what the model looks at."
+    ],
+    "data": {
+      "text": "The images come from four public sources. The last test set was kept apart: it comes from a different collection than the training images.",
+      "table": {
+        "caption": "Images in each split",
+        "head": [
+          "Split",
+          "Images",
+          "With PCOS"
+        ],
+        "bar": 1,
+        "rows": [
+          [
+            "Training",
+            2797,
+            "79.7%"
+          ],
+          [
+            "Validation",
+            599,
+            "79.6%"
+          ],
+          [
+            "Test, same source",
+            600,
+            "79.7%"
+          ],
+          [
+            "Test, separate collection",
+            897,
+            "29.8%"
+          ]
+        ]
+      }
+    },
+    "results": {
+      "text": [
+        "On 600 held-out images from the same source, FSR-Net was right 98.17% of the time (95% confidence interval 97.00 to 99.17). On 897 images from the separate collection it was right 94.09% of the time (92.42 to 95.65). All 53 errors there were false alarms; no PCOS case was missed."
+      ],
+      "table": {
+        "caption": "Size and accuracy of all ten models",
+        "head": [
+          "Model",
+          "Parameters",
+          "Same source",
+          "Separate collection"
+        ],
+        "bar": 1,
+        "barMax": 41.2,
+        "unit": "M",
+        "highlight": 1,
+        "rows": [
+          [
+            "PCONet",
+            0.58,
+            "87.83%",
+            "61.43%"
+          ],
+          [
+            "FSR-Net (ours)",
+            1.88,
+            "98.17%",
+            "94.09%"
+          ],
+          [
+            "MobileNetV2",
+            3.5,
+            "99.00%",
+            "97.55%"
+          ],
+          [
+            "DenseNet121",
+            7.98,
+            "98.50%",
+            "96.32%"
+          ],
+          [
+            "ResNet18",
+            11.7,
+            "98.50%",
+            "95.43%"
+          ],
+          [
+            "VGG16 + XGBoost",
+            14.7,
+            "92.50%",
+            "86.85%"
+          ],
+          [
+            "EfficientNetV2-S",
+            20.2,
+            "99.17%",
+            "97.21%"
+          ],
+          [
+            "ResNet50",
+            25.6,
+            "99.00%",
+            "97.88%"
+          ],
+          [
+            "ConvNeXtV2-Tiny",
+            28.6,
+            "99.00%",
+            "97.32%"
+          ],
+          [
+            "InceptionV3",
+            41.2,
+            "98.67%",
+            "95.76%"
+          ]
+        ]
+      }
+    },
+    "limits": [
+      "On the separate collection, seven of the nine other models scored higher, by up to 3.8 points. What FSR-Net offers is its size.",
+      "Its confidence scores are less well calibrated than those of the larger networks.",
+      "Each model was trained once, so the results do not show how much a second run would differ.",
+      "The two collections shared some images before cleaning, so we do not claim they are fully independent."
+    ],
+    "part": "Framework, data audit, model training, contribution analysis and writing in LaTeX.",
+    "doi": "",
+    "pdf": "",
+    "code": ""
+  },
+  {
+    "slug": "foot-ulcer-few-shot",
+    "plate": "foot",
+    "plateLabel": "Line drawing of the sole of a foot with one outlined ulcer",
+    "published": true,
+    "status": "Accepted at AIHC 2027",
+    "venue": "AIHC 2027, Hyderabad, India, January 2027",
+    "title": "Prototype-Based Cross-Domain Few-Shot Segmentation of Diabetic Foot Ulcers",
+    "short": "Foot ulcer segmentation",
+    "authors": [
+      "Aninda Nath",
+      "Shayondip Mitra",
+      "Antima Pathick Prachy"
+    ],
+    "domain": "Medical image segmentation, few-shot learning",
+    "summary": "Outlines foot ulcers in photos from a new dataset after seeing only five labelled examples, with no retraining.",
+    "lead": "The size of a foot ulcer over time shows whether it is healing. A model trained on one photo collection often does worse on another, and labelling hundreds of new images each time is not practical. We tested how far five labelled examples can go.",
+    "problem": "Photo collections differ in framing, in wound size and in what counts as wound. In the training photos a wound covers about 1.3% of the image. In the new dataset it covers 19% to 32%.",
+    "approach": {
+      "intro": "The model never sees the new dataset during training. It adapts in four steps:",
+      "ordered": true,
+      "items": [
+        [
+          "Train",
+          "on one public dataset, FUSeg."
+        ],
+        [
+          "Show",
+          "0, 1 or 5 labelled photos from the new dataset, DFUTissueSeg."
+        ],
+        [
+          "Average",
+          "what wound and background look like in those photos into two prototypes."
+        ],
+        [
+          "Label",
+          "each pixel of a new photo by the prototype it is closer to."
+        ]
+      ]
+    },
+    "contributions": [
+      "A test setup with copies removed: 1,920 records checked, 32 duplicates taken out, no image shared between roles.",
+      "A 24.3 million parameter model with a MiT-B2 encoder that adapts without retraining.",
+      "A like-for-like comparison, where every method gets the same training and the same example photos.",
+      "A second, independent training run reported next to the first."
+    ],
+    "data": {
+      "text": "Seven photos in FUSeg were in both its training and validation sets. We removed every copy of them before training.",
+      "table": {
+        "caption": "Labelled images after cleaning",
+        "head": [
+          "Role",
+          "Images"
+        ],
+        "bar": 1,
+        "rows": [
+          [
+            "Training (FUSeg)",
+            786
+          ],
+          [
+            "Validation (FUSeg)",
+            192
+          ],
+          [
+            "Example pool (DFUTissueSeg)",
+            94
+          ],
+          [
+            "Test (DFUTissueSeg)",
+            16
+          ]
+        ]
+      }
+    },
+    "results": {
+      "text": [
+        "The Dice score measures overlap with the expert outline: 0 is none, 1 is a perfect match. With five labelled photos the model reached 0.634 (± 0.070). A second training run gave 0.595. The gains over U-Net, the PANet-style model and DeepLabV3+ were statistically significant in both runs."
+      ],
+      "table": {
+        "caption": "Dice score by number of labelled photos",
+        "head": [
+          "Method",
+          "5 photos",
+          "1 photo",
+          "None"
+        ],
+        "bar": 1,
+        "barMax": 1,
+        "digits": 3,
+        "highlight": 0,
+        "rows": [
+          [
+            "Ours",
+            0.634,
+            "0.567",
+            "0.487"
+          ],
+          [
+            "Ours, second run",
+            0.595,
+            "0.517",
+            "0.434"
+          ],
+          [
+            "MiT-B2, simple decoder",
+            0.537,
+            "0.527",
+            "0.503"
+          ],
+          [
+            "DeepLabV3+",
+            0.465,
+            "0.427",
+            "0.375"
+          ],
+          [
+            "PANet-style",
+            0.451,
+            "0.375",
+            "0.399"
+          ],
+          [
+            "U-Net",
+            0.425,
+            "0.443",
+            "0.419"
+          ]
+        ]
+      }
+    },
+    "limits": [
+      "The test set is small: 16 images.",
+      "The gain over the closest variant, which uses the same encoder with a simpler decoder, was not statistically significant. With no labelled photos that variant did better.",
+      "The model tends to miss part of the wound, so it cannot replace a clinician's outline.",
+      "Patient IDs are not available, so overlap between patients could not be checked."
+    ],
+    "part": "Framework, data audit and cleaning, model training, contribution analysis and writing in LaTeX.",
+    "doi": "",
+    "pdf": "",
+    "code": ""
+  },
+  {
+    "slug": "privacy-preserving-ml",
+    "plate": "tiers",
+    "plateLabel": "Line drawing of devices, edge servers and a cloud, with the data staying on the devices",
+    "published": true,
+    "status": "Review paper, ICAITPR 2026",
+    "venue": "ICAITPR 2026",
+    "title": "Privacy-Preserving Machine Learning in Cloud and Edge Computing: Architectures, Security Risks, and Future Directions",
+    "short": "Privacy-preserving machine learning",
+    "authors": [
+      "Aninda Nath",
+      "Shayondip Mitra",
+      "Antima Pathick Prachy",
+      "Bayzid Hossain",
+      "Rittika Karmaker",
+      "Shruti"
+    ],
+    "domain": "Privacy, federated learning, edge computing",
+    "summary": "Compares the main ways to train models without exposing personal data, across 41 studies: what each one protects and what it costs.",
+    "lead": "Machine learning runs on personal data such as health records, locations and sensor readings. This review compares the main ways to train and run models without exposing that data, and what each one costs.",
+    "problem": "Surveys tend to describe one technique at a time and rarely compare them on the same terms.",
+    "approach": {
+      "intro": "We searched six digital libraries with fixed criteria, kept 41 studies and grouped them into seven categories. Each technique was then compared on privacy, computing cost, communication cost and scalability.",
+      "items": [],
+      "heading": "How we did it"
+    },
+    "contributions": [
+      "A documented review method with research questions, selection criteria and a grouping of 41 studies.",
+      "A side-by-side comparison of six techniques, backed by reported benchmarks and real deployments.",
+      "Five research gaps that still block practical use."
+    ],
+    "data": {
+      "text": "",
+      "table": {
+        "caption": "The 41 studies by category",
+        "head": [
+          "Category",
+          "Studies"
+        ],
+        "bar": 1,
+        "rows": [
+          [
+            "Federated learning",
+            12
+          ],
+          [
+            "Homomorphic encryption",
+            8
+          ],
+          [
+            "Cloud, edge and IoT security surveys",
+            8
+          ],
+          [
+            "Secure aggregation and multi-party computation",
+            5
+          ],
+          [
+            "Verifiable and blockchain-based federated learning",
+            3
+          ],
+          [
+            "Privacy attacks",
+            3
+          ],
+          [
+            "Differential privacy",
+            2
+          ]
+        ]
+      },
+      "heading": "The studies"
+    },
+    "results": {
+      "heading": "What we found",
+      "text": [
+        "No single technique fits every setting. Homomorphic encryption protects data very well but runs 10 to 1,000 times slower. Federated learning scales to many devices, but shared updates can still leak training data. Designs that layer light cryptography, added noise and secure hardware are the most practical option today."
+      ],
+      "table": {
+        "caption": "How the six techniques compare",
+        "head": [
+          "Technique",
+          "Privacy",
+          "Computing cost",
+          "Communication cost",
+          "Scalability"
+        ],
+        "rows": [
+          [
+            "Federated learning",
+            "Medium to high",
+            "Moderate",
+            "High",
+            "High"
+          ],
+          [
+            "Differential privacy",
+            "High",
+            "Low to moderate",
+            "Low",
+            "High"
+          ],
+          [
+            "Homomorphic encryption",
+            "Very high",
+            "Very high",
+            "Low, but large ciphertexts",
+            "Low"
+          ],
+          [
+            "Secure multi-party computation",
+            "High",
+            "High",
+            "High",
+            "Low to moderate"
+          ],
+          [
+            "Trusted execution environment",
+            "Medium to high",
+            "Low to moderate",
+            "Low",
+            "High"
+          ],
+          [
+            "Split learning",
+            "Moderate",
+            "Moderate",
+            "Moderate",
+            "Moderate"
+          ]
+        ]
+      }
+    },
+    "limits": [],
+    "part": "Review framework, contribution analysis and writing.",
+    "doi": "",
+    "pdf": "",
+    "code": ""
+  },
+  {
+    "slug": "bclg-fusenet",
+    "plate": "boundary",
+    "published": false,
+    "status": "Manuscript",
+    "title": "BCLG-FuseNet: Boundary-Conditioned Local–Global Fusion for Burn Wound Segmentation",
+    "authors": [
+      "Aninda Nath",
+      "Shayondip Mitra",
+      "Antima Pathick Prachy",
+      "Pramity Majumder",
+      "Naveen Kumar Yadav",
+      "Priya Ranjan Muduli"
+    ],
+    "domain": "Medical image segmentation, burn wounds",
+    "summary": "Outlines burn wounds in photos, with extra attention to the blurry edge of the wound."
+  },
+  {
+    "slug": "retfound-hmnet",
+    "plate": "retina",
+    "published": false,
+    "status": "Manuscript",
+    "title": "RETFound-HMNet: Modality-Conditioned Fusion and Clinical Prior Learning for Multi-Label Retinal Disease Classification",
+    "authors": [
+      "Aninda Nath",
+      "Shayondip Mitra",
+      "Antima Pathick Prachy",
+      "Sharad Chowdhury",
+      "Sharmi Mohajon",
+      "Pramity Majumder"
+    ],
+    "domain": "Medical image classification, retinal imaging",
+    "summary": "Looks for several eye diseases at once in retinal photos and OCT scans."
+  },
+  {
+    "slug": "low-contrast-high-disagreement",
+    "plate": "raters",
+    "published": false,
+    "status": "Poster, prepared for ICAIET 2027",
+    "title": "Low Contrast, High Disagreement: A Controlled Study of Contrast-Conditioned Boundary Supervision for Multi-Rater Dermoscopic Lesion Segmentation",
+    "authors": [
+      "Aninda Nath",
+      "Shayondip Mitra",
+      "Antima Pathick Prachy",
+      "Priya Ranjan Muduli"
+    ],
+    "domain": "Medical image segmentation, skin lesions",
+    "summary": "Asks why experts draw the edge of the same skin lesion differently, and what a model should learn from that."
+  }
+]
