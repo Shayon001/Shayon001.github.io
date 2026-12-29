@@ -1,0 +1,11 @@
+{
+  "name": "shayondip-mitra-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portfolio of Shayondip Mitra, AI/ML developer in medical image processing",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "engines": { "node": ">=18" }
+}
