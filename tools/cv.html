@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shayondip Mitra, CV</title>
+<!-- To change the CV: edit this file, open it in Chrome, press Ctrl+P, choose "Save as PDF",
+     and save it over src/assets/Shayondip-Mitra-CV.pdf -->
+<style>
+@font-face { font-family: "Mona Sans"; src: url("../src/assets/fonts/mona-sans-latin.woff2") format("woff2"); font-weight: 200 900; font-stretch: 75% 125%; }
+@page { size: A4; margin: 15mm 17mm 14mm; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #382B25; font: 400 10.4pt/1.46 "Mona Sans", Arial, sans-serif; }
+h1, h2, h3, p, ul { margin: 0; padding: 0; }
+a { color: inherit; text-decoration: none; }
+h1 { font-size: 27pt; line-height: 1; font-weight: 580; font-stretch: 110%; letter-spacing: -.035em; }
+.role { margin-top: 6pt; font-size: 12pt; }
+.contact { display: flex; flex-wrap: wrap; gap: 0 15pt; margin-top: 7pt; color: #6F4E38; }
+section { margin-top: 13pt; padding-top: 9pt; border-top: .75pt solid #CDBFAF; break-inside: avoid; }
+h2 { break-after: avoid; font-size: 12.5pt; font-weight: 620; letter-spacing: -.012em; margin-bottom: 5pt; }
+.row { display: grid; grid-template-columns: 1fr auto; gap: 0 14pt; margin-top: 8pt; break-inside: avoid; }
+h2 + .row { margin-top: 0; }
+.row h3 { font-size: 10.6pt; font-weight: 620; line-height: 1.38; }
+.row .when { color: #6A5F57; text-align: right; white-space: nowrap; }
+.row .full { grid-column: 1 / -1; }
+.by { color: #6A5F57; }
+.by b { color: #382B25; font-weight: 620; }
+ul { list-style: none; }
+.full li { padding-left: 10pt; position: relative; }
+.full li::before { content: ""; position: absolute; left: 1pt; top: 6.2pt; width: 3pt; height: 3pt; border-radius: 50%; background: #8B654A; }
+.skills { display: grid; grid-template-columns: 118pt 1fr; gap: 3pt 12pt; }
+.skills b { font-weight: 620; }
+.lead { margin-bottom: 7pt; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Shayondip Mitra</h1>
+  <p class="role">AI/ML developer in medical image processing</p>
+  <p class="contact"><a href="mailto:shayondip28@gmail.com">shayondip28@gmail.com</a><a href="https://shayon001.github.io">shayon001.github.io</a><a href="https://github.com/Shayon001">github.com/Shayon001</a><a href="https://www.linkedin.com/in/shayondip98/">linkedin.com/in/shayondip98</a><span>Bhubaneswar, India</span></p>
+</header>
+
+<section>
+  <h2>Profile</h2>
+  <p>Final-year B.Tech student who builds and tests deep learning models for medical images. Works on segmentation, classification, dataset audits and testing across datasets, with research presented at IEEE INDICON 2026 and accepted at AIHC 2027. Looking for AI/ML internships, software engineering roles and research collaboration.</p>
+</section>
+
+<section>
+  <h2>Research papers</h2>
+  <p class="lead">My work across these papers: framework, data audit, model training, contribution analysis and writing in LaTeX.</p>
+  <div class="row"><h3>FSR-Net: A Lightweight Multi-Branch Architecture for PCOS Ultrasound Classification</h3><p class="when">Presented, IEEE INDICON 2026</p>
+    <div class="full"><p class="by"><b>Shayondip Mitra</b>, Aninda Nath, Antima Pathick Prachy, Pramity Majumder, Debajit Paul, Shruti</p>
+    <ul><li>Network with 1.88 million parameters. 98.17% accuracy on 600 held-out images and 94.09% on 897 images from a separate collection.</li><li>Compared with nine other models on one cleaned dataset of 4,893 images. B.Tech major project.</li></ul></div></div>
+  <div class="row"><h3>Prototype-Based Cross-Domain Few-Shot Segmentation of Diabetic Foot Ulcers</h3><p class="when">Accepted, AIHC 2027</p>
+    <div class="full"><p class="by">Aninda Nath, <b>Shayondip Mitra</b>, Antima Pathick Prachy</p>
+    <ul><li>Adapts to a new dataset from five labelled photos without retraining: 0.634 Dice, against 0.425 to 0.465 for U-Net, PANet-style and DeepLabV3+ models.</li><li>Data audit found seven photos shared between training and validation; 32 duplicates were removed.</li></ul></div></div>
+  <div class="row"><h3>Privacy-Preserving Machine Learning in Cloud and Edge Computing: Architectures, Security Risks, and Future Directions</h3><p class="when">Review, ICAITPR 2026</p>
+    <div class="full"><p class="by">Aninda Nath, <b>Shayondip Mitra</b>, Antima Pathick Prachy, Bayzid Hossain, Rittika Karmaker, Shruti</p></div></div>
+  <div class="row"><h3>Generative AI models</h3><p class="when">Review, ICICIS 2026</p></div>
+</section>
+
+<section>
+  <h2>Not published yet</h2>
+  <div class="row"><h3>BCLG-FuseNet: Boundary-Conditioned Local–Global Fusion for Burn Wound Segmentation</h3><p class="when">Manuscript</p></div>
+  <div class="row"><h3>RETFound-HMNet: Modality-Conditioned Fusion and Clinical Prior Learning for Multi-Label Retinal Disease Classification</h3><p class="when">Manuscript</p></div>
+  <div class="row"><h3>Low Contrast, High Disagreement: A Controlled Study of Contrast-Conditioned Boundary Supervision for Multi-Rater Dermoscopic Lesion Segmentation</h3><p class="when">Poster for ICAIET 2027</p></div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+  <div class="row"><h3>Data Analysis Intern, VELOOP Rewards</h3><p class="when">Oct to Nov 2026, one month, remote</p></div>
+  <div class="row"><h3>Frontend Development Intern, CodeAlpha</h3><p class="when">20 Oct to 20 Nov 2026, online</p></div>
+  <div class="row"><h3>Python Development Intern, Pinnacle Labs</h3><p class="when">Oct 2026, one month</p></div>
+  <div class="row"><h3>Freelance graphic design</h3><p class="when">Thumbnails, logos and posters</p></div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="row"><h3>Dental X-ray detection</h3><p class="when">Python, YOLOv8, Faster R-CNN</p><p class="full">Compares two object detectors on dental X-rays from three datasets.</p></div>
+  <div class="row"><h3>Skin lesion classification</h3><p class="when">Python, EfficientNet-B0</p><p class="full">Sorts skin images from the HAM10000 dataset into lesion types. Built in a team of five students.</p></div>
+  <div class="row"><h3>Pen Fight Arena</h3><p class="when">React, TypeScript, Three.js, Socket.IO</p><p class="full">3D browser game with online matches and a mode against the computer.</p></div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="row"><h3>B.Tech, Electronics and Computer Science Engineering</h3><p class="when">2023 to 2027</p><p class="full">Kalinga Institute of Industrial Technology (KIIT), Bhubaneswar</p></div>
+  <div class="row"><h3>HSC, Cantonment Public School &amp; College, Chittagong</h3><p class="when">GPA 5.00 out of 5.00</p></div>
+  <div class="row"><h3>SSC, Chittagong Collegiate School</h3><p class="when">GPA 5.00 out of 5.00</p></div>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <b>Programming</b><span>Python, JavaScript, TypeScript, HTML, CSS</span>
+    <b>Deep learning</b><span>CNNs, transformers, U-Net, DeepLabV3+, SegFormer, EfficientNet, few-shot learning</span>
+    <b>Computer vision</b><span>Segmentation, classification, object detection (YOLOv8, Faster R-CNN), Grad-CAM</span>
+    <b>Medical images</b><span>Dataset auditing, leakage checks, ultrasound, fundus and OCT, dermoscopy, dental X-ray</span>
+    <b>Libraries and tools</b><span>PyTorch, Hugging Face Transformers, OpenCV, Git and GitHub, Kaggle Notebooks, VS Code, LaTeX, Figma</span>
+    <b>Languages</b><span>Bengali, English</span>
+  </div>
+</section>
+
+<section>
+  <h2>Certificates</h2>
+  <p>Paper presentation, IEEE INDICON 2026 (December 2026). PCB Basic Design Course, Altium Education (September 2026). Python Coder badge, Kaggle (July 2026).</p>
+</section>
+</body>
+</html>
